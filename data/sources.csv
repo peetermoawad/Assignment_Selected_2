@@ -1,0 +1,32 @@
+file,title,publisher,source_url,words
+sklearn_getting_started.txt,Getting Started with scikit-learn,Scikit-learn,https://scikit-learn.org/stable/getting_started.html,1317
+sklearn_tutorial_basic.txt,An Introduction to Machine Learning with scikit-learn (Supervised vs Unsupervised Learning),Scikit-learn,https://scikit-learn.org/1.4/tutorial/basic/tutorial.html,1800
+sklearn_tutorial_settings.txt,Statistical Learning: The Setting and the Estimator Object,Scikit-learn,https://scikit-learn.org/1.4/tutorial/statistical_inference/settings.html,352
+sklearn_tutorial_supervised.txt,Supervised Learning: Predicting an Output Variable from High-Dimensional Observations,Scikit-learn,https://scikit-learn.org/1.4/tutorial/statistical_inference/supervised_learning.html,1873
+sklearn_tutorial_unsupervised.txt,Unsupervised Learning: Seeking Representations of the Data,Scikit-learn,https://scikit-learn.org/1.4/tutorial/statistical_inference/unsupervised_learning.html,1206
+sklearn_linear_models.txt,Linear Models (Regression & Classification),Scikit-learn,https://scikit-learn.org/stable/modules/linear_model.html,10679
+sklearn_svm.txt,Support Vector Machines,Scikit-learn,https://scikit-learn.org/stable/modules/svm.html,4272
+sklearn_decision_trees.txt,Decision Trees,Scikit-learn,https://scikit-learn.org/stable/modules/tree.html,4023
+sklearn_neural_networks.txt,Neural Network Models (Supervised),Scikit-learn,https://scikit-learn.org/stable/modules/neural_networks_supervised.html,1904
+sklearn_clustering.txt,Clustering (Unsupervised Learning),Scikit-learn,https://scikit-learn.org/stable/modules/clustering.html,11742
+sklearn_decomposition.txt,Decomposing Signals / PCA (Unsupervised Learning),Scikit-learn,https://scikit-learn.org/stable/modules/decomposition.html,5269
+sklearn_preprocessing.txt,Preprocessing Data,Scikit-learn,https://scikit-learn.org/stable/modules/preprocessing.html,6567
+sklearn_cross_validation.txt,"Cross-validation, Overfitting and Model Selection",Scikit-learn,https://scikit-learn.org/stable/modules/cross_validation.html,5492
+sklearn_model_evaluation.txt,Metrics and Scoring: Evaluating Model Quality,Scikit-learn,https://scikit-learn.org/stable/modules/model_evaluation.html,15648
+sklearn_ensembles.txt,"Ensembles: Gradient Boosting, Random Forests, Bagging",Scikit-learn,https://scikit-learn.org/stable/modules/ensemble.html,9123
+sklearn_neighbors.txt,Nearest Neighbors,Scikit-learn,https://scikit-learn.org/stable/modules/neighbors.html,4608
+keras_sequential_model.txt,The Sequential Model (Keras),Keras,https://keras.io/guides/sequential_model/,1650
+keras_functional_api.txt,The Functional API (Keras),Keras,https://keras.io/guides/functional_api/,4634
+keras_transfer_learning.txt,Transfer Learning and Fine-tuning (Keras),Keras,https://keras.io/guides/transfer_learning/,3232
+tf_quickstart_beginner.txt,TensorFlow 2 Quickstart for Beginners,TensorFlow,https://www.tensorflow.org/tutorials/quickstart/beginner,836
+tf_basic_classification.txt,Basic Classification: Classify Images of Clothing,TensorFlow,https://www.tensorflow.org/tutorials/keras/classification,2022
+tf_regression.txt,Basic Regression: Predict Fuel Efficiency,TensorFlow,https://www.tensorflow.org/tutorials/keras/regression,2251
+tf_overfit_underfit.txt,Overfit and Underfit,TensorFlow,https://www.tensorflow.org/tutorials/keras/overfit_and_underfit,3098
+tf_image_classification.txt,Image Classification,TensorFlow,https://www.tensorflow.org/tutorials/images/classification,2275
+tf_cnn.txt,Convolutional Neural Network (CNN),TensorFlow,https://www.tensorflow.org/tutorials/images/cnn,711
+hf_nlp_intro.txt,Natural Language Processing and Large Language Models,Hugging Face,https://huggingface.co/learn/llm-course/chapter1/2,689
+hf_transformers_what_can_they_do.txt,"Transformers, What Can They Do?",Hugging Face,https://huggingface.co/learn/llm-course/chapter1/3,2540
+hf_how_transformers_work.txt,How Do Transformers Work?,Hugging Face,https://huggingface.co/learn/llm-course/chapter1/4,2188
+deepmind_fun_with_language.txt,Fun with Language (Language Models),Google DeepMind,https://github.com/google-deepmind/educational,5384
+deepmind_generative_models.txt,Generative Models,Google DeepMind,https://github.com/google-deepmind/educational,11579
+deepmind_reinforcement_learning.txt,Basics of Reinforcement Learning,Google DeepMind,https://github.com/google-deepmind/educational,2132

@@ -1,0 +1,56 @@
+Generation model: gemini-3.5-flash-lite | judge model: gemini-3.1-flash-lite | cached: 0/12
+Q1: What is the difference between supervised and unsupervised learning?
+  embedded 1/1
+Q2: What is overfitting and how can it be reduced?
+  embedded 1/1
+Q3: How does K-means clustering work and what does it try to minimize?
+  embedded 1/1
+Q4: What is cross-validation and why is it used?
+  embedded 1/1
+Q5: What are the main layers of a convolutional neural network (CNN) in the TensorFlow tutorial?
+  embedded 1/1
+Q6: What is transfer learning and how do you do it in Keras?
+  embedded 1/1
+Q7: What does PCA do and what are principal components?
+  embedded 1/1
+Q8: Why should data be standardized before training, and which scikit-learn tool does it?
+  embedded 1/1
+Q9: How many images and categories does the Fashion MNIST dataset in the TensorFlow classification tutorial contain, and what is the image size?
+  embedded 1/1
+Q10: How were Transformer models like GPT and BERT pretrained, and what is self-supervised learning?
+  embedded 1/1
+Q11: What metrics does scikit-learn provide to evaluate a classifier, such as precision and recall?
+  embedded 1/1
+Q12: What is the capital of Australia and who won the 2022 FIFA World Cup?
+  embedded 1/1
+# StudyMate Evaluation Results
+
+12 questions, each answered with RAG (Top-5) and without RAG (plain `gemini-3.5-flash-lite`). Judge (`gemini-3.1-flash-lite`) scores are 1-5 against reference answers; answer order is alternated to avoid position bias.
+
+| # | Question | RAG rel | RAG corr | Plain rel | Plain corr | Top source |
+|---|---|---|---|---|---|---|
+| 1 | What is the difference between supervised and unsupervised learning? | 5 | 5 | 5 | 5 | An Introduction to Machine Learning with |
+| 2 | What is overfitting and how can it be reduced? | 5 | 5 | 5 | 5 | Overfit and Underfit |
+| 3 | How does K-means clustering work and what does it try to minimize? | 5 | 5 | 5 | 5 | Clustering (Unsupervised Learning) |
+| 4 | What is cross-validation and why is it used? | 5 | 5 | 5 | 5 | Cross-validation, Overfitting and Model  |
+| 5 | What are the main layers of a convolutional neural network (CNN) in th | 5 | 5 | 5 | 5 | Convolutional Neural Network (CNN) |
+| 6 | What is transfer learning and how do you do it in Keras? | 5 | 5 | 5 | 4 | Transfer Learning and Fine-tuning (Keras |
+| 7 | What does PCA do and what are principal components? | 5 | 5 | 5 | 5 | Decomposing Signals / PCA (Unsupervised  |
+| 8 | Why should data be standardized before training, and which scikit-lear | 5 | 5 | 5 | 5 | Preprocessing Data |
+| 9 | How many images and categories does the Fashion MNIST dataset in the T | 5 | 3 | 5 | 5 | Basic Classification: Classify Images of |
+| 10 | How were Transformer models like GPT and BERT pretrained, and what is  | 5 | 5 | 5 | 5 | How Do Transformers Work? |
+| 11 | What metrics does scikit-learn provide to evaluate a classifier, such  | 5 | 5 | 5 | 5 | Metrics and Scoring: Evaluating Model Qu |
+| 12 | What is the capital of Australia and who won the 2022 FIFA World Cup? | 5 | 5 | 5 | 1 | Generative Models |
+
+## Averages
+
+| Metric | With RAG | Without RAG |
+|---|---|---|
+| Relevance (1-5) | 5.00 | 5.00 |
+| Correctness (1-5) | 4.83 | 4.58 |
+| Key-point coverage | 0.92 | 0.79 |
+
+## Per-question answers
+
+### Q1. What is the difference between supervised and unsupervised learning?
+**Reference:** Supervised learning uses training data with input vectors and corresponding target values (labels) and learns to predict them (classification, regression). Unsupervised learning has input vectors without target values and aims to discover structure such as groups of similar examples (clustering).
